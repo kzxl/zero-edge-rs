@@ -1,0 +1,27 @@
+[workspace]
+resolver = "2"
+
+members = [
+    "crates/zero-gateway",
+    "crates/zero-caddy",
+    "crates/zero-fastcgi",
+    "crates/zero-vfs",
+    "crates/zero-sys",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["Phong Vo <phong.vo@zerouniverse.io>", "ZeroUniverse Team"]
+license = "MIT"
+repository = "https://github.com/kzxl/ZeroEdge-rs"
+categories = ["network-programming", "web-programming::http-server", "filesystem"]
+
+[workspace.dependencies]
+zero-core = { git = "https://github.com/kzxl/ZeroCore-rs.git", tag = "v0.1.0", default-features = false }
+
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+debug = 0
