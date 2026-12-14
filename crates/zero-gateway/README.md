@@ -14,5 +14,5 @@ Sovereign, ultra-high-throughput, sub-millisecond API Gateway and L7 reverse pro
 
 ```toml
 [dependencies]
-zero-gateway = { git = "https://github.com/kzxl/ZeroEdge-rs.git", tag = "v0.1.0" }
+zero-gateway = { git = "https://github.com/kzxl/zero-edge-rs.git", tag = "v0.1.0" }
 ```

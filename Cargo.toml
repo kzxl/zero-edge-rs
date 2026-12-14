@@ -14,11 +14,11 @@ version = "0.1.0"
 edition = "2021"
 authors = ["Phong Vo <phong.vo@zerouniverse.io>", "ZeroUniverse Team"]
 license = "MIT"
-repository = "https://github.com/kzxl/ZeroEdge-rs"
+repository = "https://github.com/kzxl/zero-edge-rs"
 categories = ["network-programming", "web-programming::http-server", "filesystem"]
 
 [workspace.dependencies]
-zero-core = { git = "https://github.com/kzxl/ZeroCore-rs.git", tag = "v0.1.0", default-features = false }
+zero-core = { git = "https://github.com/kzxl/zero-core-rs.git", tag = "v0.1.0", default-features = false }
 
 [profile.dev]
 debug = "line-tables-only"

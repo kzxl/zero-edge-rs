@@ -3,7 +3,7 @@
 > **High-throughput Rust edge networking, L7 API gateway, declarative Caddy proxy control, zero-alloc FastCGI framing, sandboxed VFS, and Linux `/proc` telemetry.**
 
 [![Crates](https://img.shields.io/badge/Crates-5-0284c7.svg)](Cargo.toml)
-[![Depends on](https://img.shields.io/badge/Core-ZeroCore--rs-64748b.svg)](https://github.com/kzxl/ZeroCore-rs)
+[![Depends on](https://img.shields.io/badge/Core-zero-core--rs-64748b.svg)](https://github.com/kzxl/zero-core-rs)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 ---
@@ -24,11 +24,11 @@
 
 ```toml
 [dependencies]
-zero-gateway = { git = "https://github.com/kzxl/ZeroEdge-rs.git", tag = "v0.1.0" }
-zero-caddy = { git = "https://github.com/kzxl/ZeroEdge-rs.git", tag = "v0.1.0" }
-zero-fastcgi = { git = "https://github.com/kzxl/ZeroEdge-rs.git", tag = "v0.1.0" }
-zero-vfs = { git = "https://github.com/kzxl/ZeroEdge-rs.git", tag = "v0.1.0" }
-zero-sys = { git = "https://github.com/kzxl/ZeroEdge-rs.git", tag = "v0.1.0" }
+zero-gateway = { git = "https://github.com/kzxl/zero-edge-rs.git", tag = "v0.1.0" }
+zero-caddy = { git = "https://github.com/kzxl/zero-edge-rs.git", tag = "v0.1.0" }
+zero-fastcgi = { git = "https://github.com/kzxl/zero-edge-rs.git", tag = "v0.1.0" }
+zero-vfs = { git = "https://github.com/kzxl/zero-edge-rs.git", tag = "v0.1.0" }
+zero-sys = { git = "https://github.com/kzxl/zero-edge-rs.git", tag = "v0.1.0" }
 ```
 
 ---
